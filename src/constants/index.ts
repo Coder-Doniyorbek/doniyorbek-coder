@@ -30,9 +30,13 @@ import {
   tesla,
   shopify,
   carrent,
-  jobit,
+  astra,
   tripguide,
   threejs,
+  image,
+  startup,
+  mysertifikat,
+  vimora,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -64,7 +68,7 @@ const services: TService[] = [
     icon: backend,
   },
   {
-    title: "AI Dasturchi",
+    title: "Yosh StartUpchi",
     icon: creator,
   },
 ];
@@ -125,6 +129,22 @@ const technologies: TTechnology[] = [
 ];
 
 const experiences: TExperience[] = [
+    {
+    title: "Yosh StartUpchi",
+    companyName: "StartUP Base",
+    icon: startup,
+    iconBg: "#0d3e5f",
+    date: "Yanvar 2023 - Hozirgi vaqtgacha",
+    points: [
+      "Texnologiya va innovatsion g‘oyalar asosida real raqamli mahsulotlar yaratishga qiziqadigan yosh startupchiman.",
+      " Dasturlash va AI bo‘yicha bilimlarimdan foydalanib, o‘z g‘oyalarimni zamonaviy web-platformalar va ilovalarga aylantiraman.",
+      "Startup loyihalarim:",
+      "Vimora — raqamli xizmatlar va buyurtmalar platformasi",
+      "UstozTop AI — AI asosidagi ta’lim platformasi",
+      "EDU AI — AI va 3D texnologiyalarga asoslangan ta’lim platformasi",
+      "ASTRA X AI — shaxsiy AI yordamchi"
+    ],
+  },
   {
     title: "Backend Dasturchi",
     companyName: "IT Park Zomin",
@@ -155,7 +175,7 @@ const experiences: TExperience[] = [
     title: "Telegram Bot Dasturchi",
     companyName: "BotFather",
     icon: shopify,
-    iconBg: "#383E56",
+    iconBg: "#0d70cc",
     date: "Yanvar 2022 - Hozirgi vaqtgacha",
     points: [
       "Telegram botlarini ishlab chiqish va qo‘llab-quvvatlash.",
@@ -177,16 +197,17 @@ const experiences: TExperience[] = [
       "Katta hajmdagi ma'lumotlarni tahlil qilish va modellarni o'qitish uchun algoritmlarni yaratish.",
     ],
   },
+  
 ];
 
 const testimonials: TTestimonial[] = [
   {
     testimonial:
-      "Bu loyiha bizning jamoamiz uchun juda muhim edi va ChatGPT bot bizga har tomonlama yordam berdi.",
+      "ASTRA X juda zo'r ovozli yordamchi.Men uni kundalik vazifalarimni bajarishda ishlatdim va u juda foydali bo'ldi. U har doim o'z vaqtida javob berdi va mening barcha ehtiyojlarimni qondirdi.",
     name: "Rasul Karimov",
     designation: "Frontend Dasturchi",
     company: "rasuldev",
-    image: "https://avatars.mds.yandex.net/i?id=c4fe4f328f4a7635aeb73aa4d5d746ca_l-4897119-images-thumbs&ref=rim&n=13&w=720&h=720",
+    image: "https://i.pinimg.com/originals/fc/15/c2/fc15c272ac709ac76e60d0898f65c3b6.png",
   },
   {
     testimonial:
@@ -194,19 +215,61 @@ const testimonials: TTestimonial[] = [
     name: "Aliya Tursunova",
     designation: "Loyiha Menejeri",
     company: "Startup XYZ",
-    image: "https://topadvisor.biz/storage/uploads/gMvm7ISv20BIHkBOCbdxetURgGGVB9DvEed8ufAz.png",
+    image: "https://cdn3d.iconscout.com/3d/premium/thumb/user-3d-icon-png-download-4124795@0.png",
   },
   {
     testimonial:
-      "Jarvis bu juda zo'r ovozli yordamchi! U mening ish jarayonimni sezilarli darajada yaxshiladi",
+      "Vimora platformasi bu juda zo'r! Unda juda ko'p dizaynlar va shablonlar mavjud, bu esa bizning tadbirimizni yanada maxsus va esda qolarli qiladi.",
     name: "Sardor Islomov",
     designation: "Yosh Dasturchi",
     company: "itsardor",
-    image: "https://sun1-90.userapi.com/s/v1/ig2/vUouRrFii3jZundlYhLwnsT26S2bd4LYWFqSw4ddv1dtJadN4Suat0utHqE2wGeUgG_1Bq-dufpQL0wCEV0074JF.jpg?quality=95&crop=200,167,720,720&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=200x200",
+    image: "https://yt3.googleusercontent.com/ytc/AIdro_n--sa-uCcjdWU6sfGX0jtklYzPeChadikSxmSkUJodFA=s900-c-k-c0x00ffffff-no-rj",
   },
 ];
 
 const projects: TProject[] = [
+    {
+    name: "Yosh StartUpchi",
+    description:
+      "Men Doniyorbek Normurodov Zomin tumanida o'tkazilgan Ideaton startaplar tanlovining individual yo'nalishida 1-o'rinni qo'lga kiritdim. Ushbu tanlovda men o'z startap g'oyamni taqdim etdim va hakamlar hay'ati tomonidan eng innovatsion va amalga oshirilishi mumkin bo'lgan loyiha sifatida tan olindi.",
+    tags: [
+      {
+        name: "aiogram",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "telebot",
+        color: "green-text-gradient",
+      },
+      {
+        name: "infip",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: image,
+    sourceCodeLink: "https://gov.uz/oz/zomin/news/view/160109",
+  },
+    {
+    name: "AI Hackathon",
+    description:
+      "Men o'z jamoam bilan birga Jizzax National AI Hackathon 2026 tanlovida ishtirok edim va o'z bilim va ko'nikmarimni ortdirdim. Ushbu tanlovda biz sun'iy intellekt va zamonaviy texnologiyalarni qo'llab, innovatsion yechimlar yaratishga harakat qildik.Bunday tanlovlarda birgalikda ishlash juda foydali bo'ldi.",
+    tags: [
+      {
+        name: "aiogram",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "telebot",
+        color: "green-text-gradient",
+      },
+      {
+        name: "infip",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: mysertifikat,
+    sourceCodeLink: "https://eventflow.uz/uz/certificates/verify?code=28af4043-fd13-4402-81d4-99d1259b5b8b",
+  },
   {
     name: "ChatGPT 5_bot",
     description:
@@ -229,9 +292,9 @@ const projects: TProject[] = [
     sourceCodeLink: "https://t.me/Uz_ChatGPT_AI_bot",
   },
   {
-    name: "Jarvis Ovizli Yordamchi",
+    name: "ASTRA X Ovizli Yordamchi",
     description:
-      "Jarvis - bu ovozli yordamchi dastur bo'lib, foydalanuvchilarga kundalik vazifalarni bajarishda yordam beradi. U ovozli buyruqlarni tushunish va javob berish qobiliyatiga ega bo'lib, shaxsiy yordamchi sifatida ishlaydi.",
+      "ASTRA X - bu ovozli yordamchi dastur bo'lib, foydalanuvchilarga kundalik vazifalarni bajarishda yordam beradi. U ovozli buyruqlarni tushunish va javob berish qobiliyatiga ega bo'lib, shaxsiy yordamchi sifatida ishlaydi.",
     tags: [
       {
         name: "python",
@@ -246,7 +309,7 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
+    image: astra,
     sourceCodeLink: "https://github.com/",
   },
   {
@@ -269,6 +332,27 @@ const projects: TProject[] = [
     ],
     image: tripguide,
     sourceCodeLink: "https://t.me/Rassom_Chizadigan_AI_bot",
+  },
+  {
+    name: "Vimora Platformasi",
+    description:
+      "Vimora - bu sizning baxtli kuningizni elektron tarzda taklifnoma qilish imkonini beruvchi platformadir. Ushbu platforma foydalanuvchilarga o'zlarining shaxsiy elektron taklifnomalarini yaratish va ularni do'stlari va oilasi bilan baham ko'rish imkonini beradi.",
+    tags: [
+      {
+        name: "python",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "pyttsx3",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tts",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: vimora,
+    sourceCodeLink: "https://github.com/",
   },
 ];
 

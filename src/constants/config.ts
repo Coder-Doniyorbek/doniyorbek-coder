@@ -41,13 +41,13 @@ type TConfig = {
 
 export const config: TConfig = {
   html: {
-    title: "doniyorbek-coder.uz",
-    fullName: "Doniyorbek",
+    title: "Doniyorbek Normurodov",
+    fullName: "DoniyorbeK",
     email: "coderdoniyorbek@mail.com",
   },
   hero: {
     name: "Doniyorbek",
-    p: ["Yosh dasturchiman.", "Turli xil web saytlar, platformalar va Telegram botlar ishlab chiqaraman."],
+    p: ["Yosh  startupchi.", "Turli xil web saytlar, platformalar va Telegram botlar ishlab chiqaraman."],
   },
   contact: {
     p: "Aloqa",
@@ -68,7 +68,7 @@ export const config: TConfig = {
     about: {
       p: "Kirish",
       h2: "Umumiy ma'lumot",
-      content: `Men Frontend, Backend va Sun'iy intellekt yo‘nalishlarini chuqur o‘rgangan bo‘lib,
+      content: `Men Doniyorbek Normurodov, Frontend, Backend va Sun'iy intellekt yo‘nalishlarini chuqur o‘rgangan bo‘lib,
     zamonaviy web texnologiyalarini puxta egallaganman. Frontend dasturlash tillarini,
     xususan Backend va boshqa zamonaviy texnikalarni yaxshi bilaman va ularni amaliy loyihalarda
     samarali qo‘llay olaman.
@@ -90,14 +90,14 @@ export const config: TConfig = {
       h2: "Sharhlar",
     },
     works: {
-      p: "Mening ishlarim",
-      h2: "Loyihalarim",
-      content: `Quyidagi loyihalar mening ko'nikmalarim va tajribamni
+      p: "Mening sartup va loyihalarim",
+      h2: "Loyihalarim va yutuqlarim",
+      content: `Quyidagi loyiha va startuplarim mening ko'nikmalarim va tajribamni
     haqiqiy ish misollari orqali namoyish etadi. Har bir loyiha qisqacha
     tavsiflangan bo'lib, kod omborlariga va jonli namoyishlarga havolalar
     o'z ichiga oladi. Bu mening murakkab muammolarni hal qilish, turli
     texnologiyalar bilan ishlash va loyihalarni samarali boshqarish
-    qobiliyatimi aks ettiradi.`,
+    qobiliyatimi aks ettiradi.Men faqat loyxalarni yaratibgina qolmay, bu loyxalarni startup darasiga olib chiqishga harakat qilaman. Har bir loyiha mening texnik va ijodiy qobiliyatlarimni namoyish etadi.Men kelasi yillarda o‘z startuplarimni yaratib, ularni xalqaro miqyosda tanitishga intilaman. Shu bilan birga, men doimo yangi texnologiyalarni o‘rganishga va o‘z ko‘nikmalarimni oshirishga intilaman. Mening maqsadim — texnologik innovatsiyalar orqali jamiyatga foydali loyihalarni yaratish va ularni muvaffaqiyatli amalga oshirish.`,
     },
   },
 };

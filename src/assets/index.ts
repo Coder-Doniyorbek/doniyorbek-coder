@@ -19,17 +19,20 @@ import reactjs from "./tech/reactjs.png";
 import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
-import threejs from "./tech/threejs.svg";
-
+import threejs from "./tech/threejs.png";
+import mysertifikat from "./company/mysertifikat.png";
 import meta from "./company/meta.png";
+import startup from "./company/startup.png";
 import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
-
+import image from "./company/image.png";
+import doniyorbek from "./company/doniyorbek.jpg";
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
-
+import astra from "./astra.png";
+import vimora from "./vimora.png";
 export {
   logo,
   backend,
@@ -59,4 +62,10 @@ export {
   carrent,
   jobit,
   tripguide,
+  image,
+  startup,
+  doniyorbek,
+  mysertifikat,
+  astra,
+  vimora,
 };
