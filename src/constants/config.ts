@@ -33,7 +33,6 @@ type TConfig = {
   sections: {
     about: Required<TSection>;
     experience: TSection;
-    feedbacks: TSection;
     works: Required<TSection>;
   };
 };
@@ -83,10 +82,6 @@ export const config: TConfig = {
     experience: {
       p: "Hozirgacha nimalar qildim",
       h2: "Ish tajribasi",
-    },
-    feedbacks: {
-      p: "Boshqalar men haqimda nima deyishadi?",
-      h2: "Sharhlar",
     },
     works: {
       p: "Mening startup va loyihalarim",

@@ -4,7 +4,6 @@ import {
   About,
   Contact,
   Experience,
-  Feedbacks,
   Hero,
   Navbar,
   Tech,
@@ -42,7 +41,6 @@ const App = () => {
         <Works />
         <Certificates />
         <Blog />
-        <Feedbacks />
         <Resume />
         <div className="relative z-0">
           <Contact />

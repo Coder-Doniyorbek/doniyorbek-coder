@@ -3,7 +3,6 @@ import type {
   TService,
   TTechnology,
   TExperience,
-  TTestimonial,
   TProject,
 } from "../types";
 
@@ -198,33 +197,6 @@ const experiences: TExperience[] = [
   
 ];
 
-const testimonials: TTestimonial[] = [
-  {
-    testimonial:
-      "ASTRA X juda zo'r ovozli yordamchi. Men uni kundalik vazifalarimni bajarishda ishlatdim va u juda foydali bo'ldi. U har doim o'z vaqtida javob berdi va mening barcha ehtiyojlarimni qondirdi.",
-    name: "Rasul Karimov",
-    designation: "Frontend Dasturchi",
-    company: "rasuldev",
-    image: "https://i.pinimg.com/originals/fc/15/c2/fc15c272ac709ac76e60d0898f65c3b6.png",
-  },
-  {
-    testimonial:
-      "ChatGPT bot bilan ishlash juda yoqimli va samarali bo'ldi. U har doim o'z vaqtida yordam berdi va bizning barcha ehtiyojlarimizni qondirdi.",
-    name: "Aliya Tursunova",
-    designation: "Loyiha Menejeri",
-    company: "Startup XYZ",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/user-3d-icon-png-download-4124795@0.png",
-  },
-  {
-    testimonial:
-      "Vimora platformasi bu juda zo'r! Unda juda ko'p dizaynlar va shablonlar mavjud, bu esa bizning tadbirimizni yanada maxsus va esda qolarli qiladi.",
-    name: "Sardor Islomov",
-    designation: "Yosh Dasturchi",
-    company: "itsardor",
-    image: "https://yt3.googleusercontent.com/ytc/AIdro_n--sa-uCcjdWU6sfGX0jtklYzPeChadikSxmSkUJodFA=s900-c-k-c0x00ffffff-no-rj",
-  },
-];
-
 const projects: TProject[] = [
     {
     name: "Yosh StartUpchi",
@@ -354,4 +326,4 @@ const projects: TProject[] = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { services, technologies, experiences, projects };
