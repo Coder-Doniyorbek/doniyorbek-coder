@@ -14,8 +14,9 @@ const INITIAL_STATE = Object.fromEntries(
 );
 
 const emailjsConfig = {
-  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID,
-  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  // Service va Template ID maxfiy emas; Vercel'da berilmasa shu qiymatlar ishlatiladi.
+  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || "service_dx2j4ek",
+  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "template_ipzbnzc",
   autoReplyTemplateId: import.meta.env.VITE_EMAILJS_AUTO_REPLY_TEMPLATE_ID,
   publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
 };
@@ -80,6 +81,8 @@ const Contact = () => {
           name: form.name,
           email: form.email,
           message: form.message,
+          title: "Portfolio saytidan yangi xabar",
+          time: new Date().toLocaleString("uz-UZ"),
         },
         emailjsConfig.publicKey
       );
