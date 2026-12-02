@@ -1,4 +1,3 @@
-// Hammasini uzbekcha qilish ilngliz tilidagilarni
 type TSection = {
   p: string;
   h2: string;
@@ -43,11 +42,11 @@ export const config: TConfig = {
   html: {
     title: "Doniyorbek Normurodov",
     fullName: "DoniyorbeK",
-    email: "coderdoniyorbek@mail.com",
+    email: "coderdoniyorbek@gmail.com",
   },
   hero: {
     name: "Doniyorbek",
-    p: ["Yosh  startupchi.", "Turli xil web saytlar, platformalar va Telegram botlar ishlab chiqaraman."],
+    p: ["Yosh startupchi.", "Turli xil web saytlar, platformalar va Telegram botlar ishlab chiqaraman."],
   },
   contact: {
     p: "Aloqa",
@@ -86,18 +85,18 @@ export const config: TConfig = {
       h2: "Ish tajribasi",
     },
     feedbacks: {
-      p: "Boshqalar men haqimda nima deyishadi ?",
+      p: "Boshqalar men haqimda nima deyishadi?",
       h2: "Sharhlar",
     },
     works: {
-      p: "Mening sartup va loyihalarim",
+      p: "Mening startup va loyihalarim",
       h2: "Loyihalarim va yutuqlarim",
       content: `Quyidagi loyiha va startuplarim mening ko'nikmalarim va tajribamni
     haqiqiy ish misollari orqali namoyish etadi. Har bir loyiha qisqacha
     tavsiflangan bo'lib, kod omborlariga va jonli namoyishlarga havolalar
     o'z ichiga oladi. Bu mening murakkab muammolarni hal qilish, turli
     texnologiyalar bilan ishlash va loyihalarni samarali boshqarish
-    qobiliyatimi aks ettiradi.Men faqat loyxalarni yaratibgina qolmay, bu loyxalarni startup darasiga olib chiqishga harakat qilaman. Har bir loyiha mening texnik va ijodiy qobiliyatlarimni namoyish etadi.Men kelasi yillarda o‘z startuplarimni yaratib, ularni xalqaro miqyosda tanitishga intilaman. Shu bilan birga, men doimo yangi texnologiyalarni o‘rganishga va o‘z ko‘nikmalarimni oshirishga intilaman. Mening maqsadim — texnologik innovatsiyalar orqali jamiyatga foydali loyihalarni yaratish va ularni muvaffaqiyatli amalga oshirish.`,
+    qobiliyatimni aks ettiradi. Men faqat loyihalarni yaratibgina qolmay, bu loyihalarni startup darajasiga olib chiqishga harakat qilaman. Har bir loyiha mening texnik va ijodiy qobiliyatlarimni namoyish etadi. Men kelasi yillarda o‘z startuplarimni yaratib, ularni xalqaro miqyosda tanitishga intilaman. Shu bilan birga, men doimo yangi texnologiyalarni o‘rganishga va o‘z ko‘nikmalarimni oshirishga intilaman. Mening maqsadim — texnologik innovatsiyalar orqali jamiyatga foydali loyihalarni yaratish va ularni muvaffaqiyatli amalga oshirish.`,
     },
   },
 };

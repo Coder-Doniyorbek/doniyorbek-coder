@@ -19,21 +19,26 @@ Salom! Men **Doniyorbek**, **React.js** va **Three.js** bo‘yicha tajribali das
 
 ---
 
-## 📂 Loyihaning struktura
+## 📂 Loyiha tuzilishi
 
-reactjs18-3d-portfolio/
-├── public/ # Statik fayllar (favicon, images)
+```
+doniyorbek-coder/
+├── public/              # 3D modellar (desktop_pc, planet), logo, profil rasmi
 ├── src/
-│ ├── assets/ # Rasmlar va animatsiya fayllari
-│ ├── components/ # UI va 3D komponentlar
-│ ├── pages/ # Portfolio sahifalari
-│ ├── App.tsx # Asosiy React komponenti
-│ └── main.tsx # React entry point
-├── package.json
-└── README.md
-
-yaml
-Copy code
+│   ├── assets/          # Rasmlar va ikonkalar
+│   ├── components/
+│   │   ├── atoms/       # Kichik UI qismlar (Header)
+│   │   ├── canvas/      # Three.js sahnalari (Computers, Earth, Ball, Stars)
+│   │   ├── layout/      # Navbar, Loader
+│   │   └── sections/    # Sahifa bo'limlari (Hero, About, Experience, ...)
+│   ├── constants/       # Matnlar, loyihalar, tajriba (config.ts, index.ts)
+│   ├── hoc/             # SectionWrapper
+│   ├── utils/           # Framer Motion animatsiyalari
+│   ├── App.tsx
+│   └── main.tsx
+├── .env.example         # EmailJS kalitlari namunasi
+└── package.json
+```
 
 ---
 
@@ -64,20 +69,21 @@ Copy code
 
 ---
 
-## 🌐 Demo
-
-Loyihani lokal ishga tushirish uchun:
+## 🌐 Lokal ishga tushirish
 
 ```bash
-git clone https://github.com/username/reactjs18-3d-portfolio.git
-cd reactjs18-3d-portfolio
+git clone https://github.com/Coder-Doniyorbek/doniyorbek-coder.git
+cd doniyorbek-coder
 npm install
+cp .env.example .env   # EmailJS kalitlarini kiriting
 npm run dev
+```
+
 Brauzerda: http://localhost:5173
 
-📱 Kontakt
-Email: coderdoniyorbek@gmail.com
+## 📱 Kontakt
 
-LinkedIn: https://www.linkedin.com/in/doniyorbek-normurodov-694a16376/
-
-GitHub: https://github.com/Robotech203
+- Email: coderdoniyorbek@gmail.com
+- LinkedIn: https://www.linkedin.com/in/doniyorbek-normurodov-694a16376/
+- GitHub: https://github.com/Coder-Doniyorbek
+- Telegram: https://t.me/doniyorbek_coder

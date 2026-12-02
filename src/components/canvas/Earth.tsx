@@ -3,6 +3,8 @@ import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 
 import CanvasLoader from "../layout/Loader";
+import CanvasErrorBoundary from "../layout/CanvasErrorBoundary";
+import { useIsMobile } from "../../hooks/useIsMobile";
 
 const Earth = () => {
   const earth = useGLTF("./planet/scene.gltf");
@@ -13,11 +15,16 @@ const Earth = () => {
 };
 
 const EarthCanvas = () => {
+  const isMobile = useIsMobile();
+
   return (
-    <Canvas
+    <CanvasErrorBoundary>
+      <Canvas
       shadows
-      frameloop="demand"
-      dpr={[1, 2]}
+      frameloop="always" // autoRotate ishlashi uchun
+      dpr={isMobile ? [1, 1.5] : [1, 2]}
+      // Telefonda sahifani surishni to'smasin
+      style={isMobile ? { pointerEvents: "none" } : undefined}
       gl={{ preserveDrawingBuffer: true }}
       camera={{
         fov: 45,
@@ -39,6 +46,7 @@ const EarthCanvas = () => {
         <Preload all />
       </Suspense>
     </Canvas>
+    </CanvasErrorBoundary>
   );
 };
 

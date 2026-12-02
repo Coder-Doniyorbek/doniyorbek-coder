@@ -3,6 +3,7 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { Points, PointMaterial, Preload } from "@react-three/drei";
 import { random } from "maath";
 import { TypedArray } from "three";
+import CanvasErrorBoundary from "../layout/CanvasErrorBoundary";
 
 const Stars = (props: any) => {
   const ref = useRef<THREE.Points>();
@@ -35,13 +36,15 @@ const Stars = (props: any) => {
 const StarsCanvas = () => {
   return (
     <div className="absolute inset-0 z-[-1] h-auto w-full">
-      <Canvas camera={{ position: [0, 0, 1] }}>
+      <CanvasErrorBoundary>
+      <Canvas camera={{ position: [0, 0, 1] }} dpr={[1, 1.5]}>
         <Suspense fallback={null}>
           <Stars />
         </Suspense>
 
         <Preload all />
       </Canvas>
+      </CanvasErrorBoundary>
     </div>
   );
 };

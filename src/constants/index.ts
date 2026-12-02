@@ -1,4 +1,3 @@
-// Hammasini uzbekcha qilish ilngliz tilidagilarni
 import type {
   TNavLink,
   TService,
@@ -25,18 +24,8 @@ import {
   git,
   figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  astra,
-  tripguide,
   threejs,
-  image,
   startup,
-  mysertifikat,
-  vimora,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -49,8 +38,17 @@ export const navLinks: TNavLink[] = [
     title: "Loyihalarim",
   },
   {
+    id: "resume",
+    title: "Rezyume",
+  },
+  {
     id: "contact",
     title: "Bog'lanish",
+  },
+  {
+    id: "blog-link",
+    title: "Blog",
+    href: "https://coder-doniyorbek.github.io/Blog-sayt/",
   },
 ];
 
@@ -148,7 +146,7 @@ const experiences: TExperience[] = [
   {
     title: "Backend Dasturchi",
     companyName: "IT Park Zomin",
-    icon: starbucks,
+    icon: backend,
     iconBg: "#383E56",
     date: "May 2024 - Hozirgi vaqtgacha",
     points: [
@@ -161,7 +159,7 @@ const experiences: TExperience[] = [
   {
     title: "Web Dasturchi",
     companyName: "Mohirdev",
-    icon: tesla,
+    icon: web,
     iconBg: "#E6DEDD",
     date: "Aprel 2025 - Hozirgi vaqtgacha",
     points: [
@@ -173,8 +171,8 @@ const experiences: TExperience[] = [
   },
   {
     title: "Telegram Bot Dasturchi",
-    companyName: "BotFather",
-    icon: shopify,
+    companyName: "Mustaqil loyihalar",
+    icon: mobile,
     iconBg: "#0d70cc",
     date: "Yanvar 2022 - Hozirgi vaqtgacha",
     points: [
@@ -186,8 +184,8 @@ const experiences: TExperience[] = [
   },
   {
     title: "AI Dasturchi",
-    companyName: "ChatGPT",
-    icon: meta,
+    companyName: "Mustaqil loyihalar",
+    icon: creator,
     iconBg: "#E6DEDD",
     date: "Yanvar 2023 - Hozirgi vaqtgacha",
     points: [
@@ -203,7 +201,7 @@ const experiences: TExperience[] = [
 const testimonials: TTestimonial[] = [
   {
     testimonial:
-      "ASTRA X juda zo'r ovozli yordamchi.Men uni kundalik vazifalarimni bajarishda ishlatdim va u juda foydali bo'ldi. U har doim o'z vaqtida javob berdi va mening barcha ehtiyojlarimni qondirdi.",
+      "ASTRA X juda zo'r ovozli yordamchi. Men uni kundalik vazifalarimni bajarishda ishlatdim va u juda foydali bo'ldi. U har doim o'z vaqtida javob berdi va mening barcha ehtiyojlarimni qondirdi.",
     name: "Rasul Karimov",
     designation: "Frontend Dasturchi",
     company: "rasuldev",
@@ -234,40 +232,40 @@ const projects: TProject[] = [
       "Men Doniyorbek Normurodov Zomin tumanida o'tkazilgan Ideaton startaplar tanlovining individual yo'nalishida 1-o'rinni qo'lga kiritdim. Ushbu tanlovda men o'z startap g'oyamni taqdim etdim va hakamlar hay'ati tomonidan eng innovatsion va amalga oshirilishi mumkin bo'lgan loyiha sifatida tan olindi.",
     tags: [
       {
-        name: "aiogram",
+        name: "startup",
         color: "blue-text-gradient",
       },
       {
-        name: "telebot",
+        name: "ideathon",
         color: "green-text-gradient",
       },
       {
-        name: "infip",
+        name: "g'olib",
         color: "pink-text-gradient",
       },
     ],
-    image: image,
+    image: "/images/projects/ideaton-startup-tanlovi-golibi.jpg?v=2",
     sourceCodeLink: "https://gov.uz/oz/zomin/news/view/160109",
   },
     {
     name: "AI Hackathon",
     description:
-      "Men o'z jamoam bilan birga Jizzax National AI Hackathon 2026 tanlovida ishtirok edim va o'z bilim va ko'nikmarimni ortdirdim. Ushbu tanlovda biz sun'iy intellekt va zamonaviy texnologiyalarni qo'llab, innovatsion yechimlar yaratishga harakat qildik.Bunday tanlovlarda birgalikda ishlash juda foydali bo'ldi.",
+      "Men o'z jamoam bilan birga Jizzax National AI Hackathon 2026 tanlovida ishtirok etdim va o'z bilim va ko'nikmalarimni oshirdim. Ushbu tanlovda biz sun'iy intellekt va zamonaviy texnologiyalarni qo'llab, innovatsion yechimlar yaratishga harakat qildik. Bunday tanlovlarda birgalikda ishlash juda foydali bo'ldi.",
     tags: [
       {
-        name: "aiogram",
+        name: "ai",
         color: "blue-text-gradient",
       },
       {
-        name: "telebot",
+        name: "hackathon",
         color: "green-text-gradient",
       },
       {
-        name: "infip",
+        name: "jamoa",
         color: "pink-text-gradient",
       },
     ],
-    image: mysertifikat,
+    image: "/images/projects/jizzax-ai-hackathon-2026-sertifikat.jpg?v=2",
     sourceCodeLink: "https://eventflow.uz/uz/certificates/verify?code=28af4043-fd13-4402-81d4-99d1259b5b8b",
   },
   {
@@ -288,11 +286,11 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
+    image: "/images/projects/chatgpt-telegram-bot.jpg?v=2",
     sourceCodeLink: "https://t.me/Uz_ChatGPT_AI_bot",
   },
   {
-    name: "ASTRA X Ovizli Yordamchi",
+    name: "ASTRA X Ovozli Yordamchi",
     description:
       "ASTRA X - bu ovozli yordamchi dastur bo'lib, foydalanuvchilarga kundalik vazifalarni bajarishda yordam beradi. U ovozli buyruqlarni tushunish va javob berish qobiliyatiga ega bo'lib, shaxsiy yordamchi sifatida ishlaydi.",
     tags: [
@@ -309,8 +307,8 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
-    image: astra,
-    sourceCodeLink: "https://github.com/",
+    image: "/images/projects/astra-x-ovozli-yordamchi.jpg?v=2",
+    sourceCodeLink: "https://github.com/Coder-Doniyorbek",
   },
   {
     name: "Rassom AI_Bot",
@@ -330,7 +328,7 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
+    image: "/images/projects/rassom-ai-telegram-bot.jpg?v=2",
     sourceCodeLink: "https://t.me/Rassom_Chizadigan_AI_bot",
   },
   {
@@ -339,20 +337,20 @@ const projects: TProject[] = [
       "Vimora - bu sizning baxtli kuningizni elektron tarzda taklifnoma qilish imkonini beruvchi platformadir. Ushbu platforma foydalanuvchilarga o'zlarining shaxsiy elektron taklifnomalarini yaratish va ularni do'stlari va oilasi bilan baham ko'rish imkonini beradi.",
     tags: [
       {
-        name: "python",
+        name: "web",
         color: "blue-text-gradient",
       },
       {
-        name: "pyttsx3",
+        name: "platforma",
         color: "green-text-gradient",
       },
       {
-        name: "tts",
+        name: "taklifnoma",
         color: "pink-text-gradient",
       },
     ],
-    image: vimora,
-    sourceCodeLink: "https://github.com/",
+    image: "/images/projects/vimora-elektron-taklifnoma-platformasi.jpg?v=2",
+    sourceCodeLink: "https://github.com/Coder-Doniyorbek",
   },
 ];
 

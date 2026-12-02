@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
@@ -7,9 +7,10 @@ import { SectionWrapper } from "../../hoc";
 import { fadeIn } from "../../utils/motion";
 import { config } from "../../constants/config";
 import { Header } from "../atoms/Header";
+import { useIsMobile } from "../../hooks/useIsMobile";
 
-// Rasm company papkasida
-import doniyorbek from "../../assets/company/doniyorbek.jpg";
+// Rasm public/images papkasida — Google Images uchun doimiy manzil
+const doniyorbek = "/images/doniyorbek-normurodov.jpg";
 
 interface IServiceCard {
   index: number;
@@ -21,36 +22,42 @@ const ServiceCard: React.FC<IServiceCard> = ({
   index,
   title,
   icon,
-}) => (
-  <Tilt
-    glareEnable
-    tiltEnable
-    tiltMaxAngleX={30}
-    tiltMaxAngleY={30}
-    glareColor="#aaa6c3"
-  >
-    <div className="max-w-[250px] w-full xs:w-[250px]">
-      <motion.div
-        variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-        className="green-pink-gradient shadow-card w-full rounded-[20px] p-[1px]"
-      >
-        <div className="bg-tertiary flex min-h-[280px] flex-col items-center justify-evenly rounded-[20px] px-12 py-5">
-          <img
-            src={icon}
-            alt={title}
-            className="h-16 w-16 object-contain"
-          />
+}) => {
+  const isMobile = useIsMobile();
 
-          <h3 className="text-center text-[20px] font-bold text-white">
-            {title}
-          </h3>
-        </div>
-      </motion.div>
-    </div>
-  </Tilt>
-);
+  return (
+    <Tilt
+      glareEnable={!isMobile}
+      tiltEnable={!isMobile}
+      tiltMaxAngleX={30}
+      tiltMaxAngleY={30}
+      glareColor="#aaa6c3"
+    >
+      <div className="w-full sm:max-w-[250px] xs:w-[250px] max-sm:w-full">
+        <motion.div
+          variants={fadeIn("right", "spring", isMobile ? index * 0.15 : index * 0.5, 0.75)}
+          className="green-pink-gradient shadow-card w-full rounded-[20px] p-[1px]"
+        >
+          <div className="bg-tertiary flex min-h-[280px] flex-col items-center justify-evenly rounded-[20px] px-12 py-5 max-sm:min-h-[150px] max-sm:gap-3 max-sm:px-3 max-sm:py-5">
+            <img
+              src={icon}
+              alt={title}
+              className="h-16 w-16 object-contain max-sm:h-12 max-sm:w-12"
+            />
+
+            <h3 className="text-center text-[20px] font-bold text-white max-sm:text-[15px] max-sm:leading-tight">
+              {title}
+            </h3>
+          </div>
+        </motion.div>
+      </div>
+    </Tilt>
+  );
+};
 
 const About = () => {
+  const [expanded, setExpanded] = useState(false);
+
   return (
     <>
       <Header
@@ -59,16 +66,28 @@ const About = () => {
       />
 
       {/* Matn + Rasm */}
-      <div className="mt-6 flex items-center gap-12 max-lg:flex-col">
+      <div className="mt-6 flex items-center gap-12 max-lg:flex-col-reverse max-sm:mt-8 max-sm:gap-8">
 
         {/* ==================== CHAP TOMON ==================== */}
         <motion.div
           variants={fadeIn("right", "spring", 0.1, 1)}
           className="flex-1"
         >
-          <p className="text-secondary max-w-3xl text-[17px] leading-[30px]">
+          <p
+            className={`text-secondary max-w-3xl text-[17px] leading-[30px] max-sm:text-[15px] max-sm:leading-[26px] ${
+              expanded ? "" : "max-sm:line-clamp-6"
+            }`}
+          >
             {config.sections.about.content}
           </p>
+          {/* Telefonda uzun matnni yig'ib qo'yamiz */}
+          <button
+            type="button"
+            onClick={() => setExpanded(!expanded)}
+            className="mt-3 text-[14px] font-semibold text-[#915EFF] sm:hidden"
+          >
+            {expanded ? "Yopish ↑" : "Batafsil o'qish ↓"}
+          </button>
         </motion.div>
 
         {/* ==================== O‘NG TOMON — RASM ==================== */}
@@ -89,6 +108,8 @@ const About = () => {
                 flex
                 h-[480px]
                 w-[370px]
+                max-sm:h-[360px]
+                max-sm:w-[280px]
                 items-end
                 justify-center
                 overflow-hidden
@@ -112,7 +133,9 @@ const About = () => {
               {/* Rasm */}
               <img
                 src={doniyorbek}
-                alt="Doniyorbek Normurodov"
+                alt="Doniyorbek Normurodov — Full Stack Developer va AI Engineer, IT Park Zomin"
+                width={619}
+                height={1280}
                 className="
                   relative
                   z-10
@@ -145,7 +168,7 @@ const About = () => {
       </div>
 
       {/* ==================== XIZMATLAR ==================== */}
-      <div className="mt-20 flex flex-wrap gap-10 max-sm:justify-center">
+      <div className="mt-20 flex flex-wrap gap-10 max-sm:mt-10 max-sm:grid max-sm:grid-cols-2 max-sm:gap-4">
         {services.map((service, index) => (
           <ServiceCard
             key={service.title}

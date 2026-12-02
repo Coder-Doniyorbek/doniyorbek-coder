@@ -13,6 +13,12 @@ import {
 } from "./components";
 import { useEffect } from "react";
 import { config } from "./constants/config";
+import Preloader from "./components/layout/Preloader";
+import Footer from "./components/layout/Footer";
+import CustomCursor from "./components/layout/CustomCursor";
+import Resume from "./components/sections/Resume";
+import Certificates from "./components/sections/Certificates";
+import Blog from "./components/sections/Blog";
 
 const App = () => {
   useEffect(() => {
@@ -23,7 +29,9 @@ const App = () => {
 
   return (
     <BrowserRouter>
-      <div className="bg-primary relative z-0">
+      <Preloader />
+      <CustomCursor />
+      <div className="bg-primary relative z-0 [overflow-x:clip]">
         <div className="bg-hero-pattern bg-cover bg-center bg-no-repeat">
           <Navbar />
           <Hero />
@@ -32,9 +40,13 @@ const App = () => {
         <Experience />
         <Tech />
         <Works />
+        <Certificates />
+        <Blog />
         <Feedbacks />
+        <Resume />
         <div className="relative z-0">
           <Contact />
+          <Footer />
           <StarsCanvas />
         </div>
       </div>

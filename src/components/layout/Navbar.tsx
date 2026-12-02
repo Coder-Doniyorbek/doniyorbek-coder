@@ -65,25 +65,31 @@ const Navbar = () => {
           }}
         >
           <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
-          <p className="flex cursor-pointer text-[18px] font-bold text-white ">
+          <p className="flex cursor-pointer whitespace-nowrap text-[18px] font-bold text-white ">
             {config.html.title}
           </p>
         </Link>
 
-        <ul className="hidden list-none flex-row gap-10 sm:flex">
+        <ul className="hidden list-none flex-row items-center gap-8 lg:flex xl:gap-10">
           {navLinks.map((nav) => (
             <li
               key={nav.id}
               className={`${
                 active === nav.id ? "text-white" : "text-secondary"
-              } cursor-pointer text-[18px] font-medium hover:text-white`}
+              } cursor-pointer whitespace-nowrap text-[18px] font-medium hover:text-white`}
             >
-              <a href={`#${nav.id}`}>{nav.title}</a>
+              {nav.href ? (
+                <a href={nav.href} target="_blank" rel="noopener noreferrer" className="nav-blog-pill">
+                  {nav.title} <span aria-hidden>↗</span>
+                </a>
+              ) : (
+                <a href={`#${nav.id}`}>{nav.title}</a>
+              )}
             </li>
           ))}
         </ul>
 
-        <div className="flex flex-1 items-center justify-end sm:hidden">
+        <div className="flex flex-1 items-center justify-end lg:hidden">
           <img
             src={toggle ? close : menu}
             alt="menu"
@@ -107,7 +113,13 @@ const Navbar = () => {
                     setToggle(!toggle);
                   }}
                 >
-                  <a href={`#${nav.id}`}>{nav.title}</a>
+                  {nav.href ? (
+                    <a href={nav.href} target="_blank" rel="noopener noreferrer" className="text-[#f272c8]">
+                      {nav.title} ↗
+                    </a>
+                  ) : (
+                    <a href={`#${nav.id}`}>{nav.title}</a>
+                  )}
                 </li>
               ))}
             </ul>
