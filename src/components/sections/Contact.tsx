@@ -7,6 +7,7 @@ import { SectionWrapper } from "../../hoc";
 import { slideIn } from "../../utils/motion";
 import { config } from "../../constants/config";
 import { Header } from "../atoms/Header";
+import { StatusModal, StatusModalState } from "../atoms/StatusModal";
 import Socials from "./Socials";
 
 const INITIAL_STATE = Object.fromEntries(
@@ -26,6 +27,7 @@ const Contact = () => {
 
   const [form, setForm] = useState(INITIAL_STATE);
   const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState<StatusModalState>(null);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -43,7 +45,11 @@ const Contact = () => {
 
     // Bo'sh maydonlarni tekshirish
     if (!form.name || !form.email || !form.message) {
-      alert("Iltimos, barcha maydonlarni to'ldiring.");
+      setStatus({
+        type: "error",
+        title: "Maydonlar to'ldirilmagan",
+        text: "Ism, email va xabar maydonlarini to'ldiring.",
+      });
       return;
     }
 
@@ -61,9 +67,11 @@ const Contact = () => {
           : "YO'Q",
       });
 
-      alert(
-        "EmailJS sozlamalarida xatolik bor. .env faylini tekshiring."
-      );
+      setStatus({
+        type: "error",
+        title: "Xabar yuborilmadi",
+        text: "Forma vaqtincha ishlamayapti. Telegram orqali yozing: @doniyorbek_coder",
+      });
 
       return;
     }
@@ -118,9 +126,11 @@ const Contact = () => {
       // ==========================================
       // MUVAFFAQIYAT
       // ==========================================
-      alert(
-        "Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog'lanaman."
-      );
+      setStatus({
+        type: "success",
+        title: "Xabaringiz yuborildi",
+        text: `Rahmat, ${form.name}! Tez orada siz bilan bog'lanaman.`,
+      });
 
       // Formani tozalash
       setForm(INITIAL_STATE);
@@ -130,11 +140,11 @@ const Contact = () => {
   console.error("❌ Text:", error?.text);
   console.error("❌ Message:", error?.message);
 
-  alert(
-    `EmailJS xatosi:\n\nStatus: ${error?.status || "Noma'lum"}\nXabar: ${
-      error?.text || error?.message || "Noma'lum xato"
-    }`
-  );
+  setStatus({
+    type: "error",
+    title: "Xabar yuborilmadi",
+    text: "Nimadir xato ketdi. Birozdan keyin qayta urinib ko'ring yoki Telegram orqali yozing: @doniyorbek_coder",
+  });
 } finally {
   setLoading(false);
 }
@@ -142,6 +152,7 @@ const Contact = () => {
 
   return (
     <>
+    <StatusModal status={status} onClose={() => setStatus(null)} />
     <Socials />
     <div className="flex flex-col-reverse gap-10 overflow-hidden xl:mt-12 xl:flex-row">
       {/* ==========================================
