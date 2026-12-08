@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://doniyorbek-coder.uz/sitemap.xml
+Sitemap: https://www.doniyorbek-coder.uz/sitemap.xml
